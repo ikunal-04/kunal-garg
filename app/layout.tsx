@@ -1,45 +1,49 @@
-import { Container } from '@/components/common/container';
-import { Navbar } from '@/components/common/navbar';
-import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
-import './globals.css';
+import type { Metadata, Viewport } from 'next';
+import { GeistSans } from 'geist/font/sans';
 import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
+import { site } from './data';
+import './globals.css';
 
-const inter = Inter({ subsets: ['latin'] });
-
-const title = 'Kunal Garg';
-const description =
-  'Full-Stack AI Engineer building production LLM agents. Currently @ OnFinance AI.';
+const title = `${site.name} | AI Engineer`;
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title,
-  description,
+  description: site.description,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
   robots: 'index, follow',
-  classification: 'Blog, Person Portfolio',
-  keywords: 'blog, personal portfolio, tech, Kunal Garg, software engineering',
+  alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
+    url: site.url,
     title,
-    description,
-    siteName: title,
+    description: site.description,
+    siteName: site.name,
   },
-  creator: 'Kunal Garg',
+  twitter: {
+    card: 'summary',
+    title,
+    description: site.description,
+    creator: '@kunalg_twt',
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: '#000000',
+  colorScheme: 'dark',
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang='en'>
-      <body className={inter.className}>
-        <Container>
-          <Navbar />
-          <div className='mb-4' />
-          {children}
-        </Container>
+    <html lang='en' className={GeistSans.variable}>
+      <body>
+        {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
