@@ -2,7 +2,7 @@
 
 export const site = {
   name: 'Kunal Garg',
-  role: 'AI and backend engineer, New Delhi',
+  role: 'AI and backend engineer, Bengaluru',
   url: 'https://kunal-garg.vercel.app',
   description:
     'AI and backend engineer building production LLM agents. Currently at OnFinance AI.',
@@ -37,7 +37,7 @@ export const experience: Job[] = [
     logo: '/logos/onfinance.jpg',
     role: 'Full Stack Developer, AI agents and backend',
     dates: 'Feb 2026 to now',
-    location: 'New Delhi',
+    location: 'Bengaluru',
   },
   {
     company: 'Orchids (YC W25)',
