@@ -4,12 +4,16 @@ import {
   education,
   experience,
   links,
+  mailto,
   openSource,
+  availability,
   projects,
   site,
   stack,
 } from './data';
 import { Shortcuts } from './shortcuts';
+import { CopyEmail } from './copy-email';
+import { profileJsonLd } from './json-ld';
 
 const external = { target: '_blank', rel: 'noreferrer' } as const;
 
@@ -44,6 +48,12 @@ function Meta({ dates, place }: { dates: string; place: string }) {
 export default function Home() {
   return (
     <main className='page'>
+      <script
+        type='application/ld+json'
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(profileJsonLd()).replace(/</g, '\\u003c'),
+        }}
+      />
       <Shortcuts />
 
       <nav className='nav'>
@@ -59,7 +69,7 @@ export default function Home() {
         <a className='quiet' href={links.x} {...external}>
           X
         </a>
-        <a className='quiet' href={`mailto:${links.email}`}>
+        <a className='quiet' href={mailto(availability.emailSubject)}>
           Email
         </a>
       </nav>
@@ -67,6 +77,15 @@ export default function Home() {
       <header className='header'>
         <h1>{site.name}</h1>
         <p className='dim'>{site.role}</p>
+        <p className='status small'>
+          <span className='dot' aria-hidden='true' />
+          <span>
+            {availability.headline}.{' '}
+            <a className='underlined' href={mailto(availability.emailSubject)}>
+              Get in touch
+            </a>
+          </span>
+        </p>
       </header>
 
       <Section title='About'>
@@ -82,7 +101,12 @@ export default function Home() {
           {experience.map((job) => (
             <li key={job.company} className='row'>
               <a className='logo' href={job.href} {...external}>
-                <Image src={job.logo} alt='' width={40} height={40} />
+                <Image
+                  src={job.logo}
+                  alt={`${job.company} logo`}
+                  width={40}
+                  height={40}
+                />
               </a>
               <div className='row-body'>
                 <div>
@@ -159,10 +183,19 @@ export default function Home() {
       </Section>
 
       <Section title='Contact'>
-        <p>
-          <a className='underlined' href={`mailto:${links.email}`}>
+        <p className='contact-lead'>
+          {availability.headline} ({availability.detail}). Recruiters and
+          founders: email is the fastest way to reach me, and the{' '}
+          <a className='underlined' href={links.resume} {...external}>
+            resume
+          </a>{' '}
+          is one click away.
+        </p>
+        <p className='email-row'>
+          <a className='underlined' href={mailto(availability.emailSubject)}>
             {links.email}
           </a>
+          <CopyEmail email={links.email} />
         </p>
         <p className='link-row small'>
           <a className='underlined' href={links.linkedin} {...external}>

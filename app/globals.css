@@ -282,3 +282,56 @@ kbd {
     animation: none;
   }
 }
+
+/* Recruiter call to action */
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin-top: 1.25rem;
+  color: var(--dim);
+}
+
+.status .dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  background: #3ecf8e;
+  box-shadow: 0 0 0 3px rgb(62 207 142 / 0.15);
+}
+
+.status a {
+  color: var(--ink);
+}
+
+.contact-lead {
+  color: var(--dim);
+  line-height: 1.625;
+  margin-bottom: 1rem;
+}
+
+.contact-lead a {
+  color: var(--ink);
+}
+
+.email-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.copy {
+  background: none;
+  border: 0;
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.copy:focus-visible {
+  outline: 1px solid var(--ink);
+  outline-offset: 3px;
+}

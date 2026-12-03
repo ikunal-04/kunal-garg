@@ -4,9 +4,44 @@ export const site = {
   name: 'Kunal Garg',
   role: 'AI and backend engineer, Bengaluru',
   url: 'https://kunal-garg.vercel.app',
+  // <title>: name first (people search the name), then the roles recruiters search.
+  title: 'Kunal Garg | AI Engineer, LLM Agents and Backend | Bengaluru',
+  // ~155 chars, shown as the Google snippet.
   description:
-    'AI and backend engineer building production LLM agents. Currently at OnFinance AI.',
+    'Kunal Garg is an AI and backend engineer in Bengaluru building production LLM agents with LangGraph, Python and FastAPI at OnFinance AI. Open to new roles.',
+  image: '/kunal-garg.jpg',
+  updated: '2026-12-03',
 };
+
+// Recruiter call to action, shown under the name and in Contact.
+export const availability = {
+  headline: 'Open to AI and backend engineering roles',
+  detail: 'Bengaluru, remote, or relocation',
+  emailSubject: 'Role for Kunal Garg',
+};
+
+// Used for <meta keywords>, JSON-LD knowsAbout and llms.txt.
+export const keywords = [
+  'Kunal Garg',
+  'AI Engineer',
+  'AI Engineer Bengaluru',
+  'Backend Engineer',
+  'LLM Engineer',
+  'LLM agents',
+  'Agentic AI',
+  'LangGraph',
+  'LangChain',
+  'Langfuse',
+  'LLM evals',
+  'RAG',
+  'MCP',
+  'Python',
+  'FastAPI',
+  'TypeScript',
+  'Next.js',
+  'Voice AI',
+  'OnFinance AI',
+];
 
 export const links = {
   resume: '/resume.pdf',
@@ -119,6 +154,9 @@ export const stack = [
   },
   { label: 'Frontend', items: 'TypeScript, React, Next.js' },
 ];
+
+export const mailto = (subject?: string) =>
+  `mailto:${links.email}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`;
 
 export const education = {
   degree: 'B.Tech, Electronics and Communication',

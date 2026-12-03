@@ -2,31 +2,54 @@ import type { Metadata, Viewport } from 'next';
 import { GeistSans } from 'geist/font/sans';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
-import { site } from './data';
+import { keywords, site } from './data';
 import './globals.css';
-
-const title = `${site.name} | AI Engineer`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title,
+  title: site.title,
   description: site.description,
+  applicationName: site.name,
+  keywords,
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
-  robots: 'index, follow',
+  publisher: site.name,
+  category: 'technology',
   alternates: { canonical: '/' },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
   openGraph: {
-    type: 'website',
+    type: 'profile',
+    firstName: 'Kunal',
+    lastName: 'Garg',
+    username: 'ikunal-04',
     url: site.url,
-    title,
+    title: site.title,
     description: site.description,
     siteName: site.name,
+    locale: 'en_US',
   },
   twitter: {
-    card: 'summary',
-    title,
+    card: 'summary_large_image',
+    title: site.title,
     description: site.description,
     creator: '@kunalg_twt',
+  },
+  // Set these in Vercel env vars after verifying in Google Search Console / Bing Webmaster Tools.
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+    other: process.env.BING_SITE_VERIFICATION
+      ? { 'msvalidate.01': process.env.BING_SITE_VERIFICATION }
+      : undefined,
   },
 };
 

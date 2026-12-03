@@ -1,0 +1,35 @@
+# Kunal Garg
+
+> AI and backend engineer in Bengaluru, India. Builds production LLM agents (LangGraph, LangChain, Langfuse, LLM evals) and the Python/FastAPI services they run on, at OnFinance AI. Open to AI and backend engineering roles: Bengaluru, remote, or relocation.
+
+- Site: https://kunal-garg.vercel.app
+- Resume (PDF): https://kunal-garg.vercel.app/resume.pdf
+- Email: kunalgarg054@gmail.com
+- GitHub: https://github.com/ikunal-04
+- LinkedIn: https://www.linkedin.com/in/ikunal04/
+- X: https://x.com/kunalg_twt
+
+## Experience
+
+- OnFinance AI, Bengaluru (Feb 2026 to present): Full Stack Developer, AI agents and backend. LangGraph agents that turn bank and NBFC policies into compliance controls, LLM eval suites with release gates, multi-cloud audit-log streaming (AWS Kinesis Firehose, GCP Pub/Sub, Trino), FastAPI performance work. 389 merged PRs.
+- Orchids (YC W25), remote (Aug 2025 to Oct 2025): Software Engineer intern. Two-way GitHub sync, real-time multiplayer editing over WebSockets, a Stripe payments agent.
+- Buildorz, remote (Dec 2024 to Oct 2025): Full Stack Developer intern. NumPay, gasless USDC payments to phone numbers on Base.
+
+## Projects
+
+- Euno: voice and text AI companion. Streaming Deepgram STT, Gemini, Deepgram TTS, barge-in, mem0 memory. https://euno-ai.vercel.app/ , https://github.com/ikunal-04/euno
+- Innpae: turns a plain-English product idea into a working backend. https://github.com/ikunal-04/innpae
+- aoVest: token vesting on AO (Arweave). $3,000 bounty and $5,000 funding at Arweave India Hacker House 2024. https://github.com/ikunal-04/aovest
+
+## Open source
+
+- Supabase: hybrid-search ranking fix, merged PR #22052
+- Formbricks: password reset with email delivery and audit logs, merged PR #5219
+
+## Skills
+
+Python, TypeScript, SQL; LangGraph, LangChain, MCP, Langfuse, LLM evals, RAG, AWS Bedrock, mem0; FastAPI, Node.js, Next.js, React, WebSockets, SSE; PostgreSQL, MongoDB, Redis, Trino; AWS, GCP, Docker, Kubernetes, GitHub Actions.
+
+## Education
+
+B.Tech, Electronics and Communication Engineering, Maharaja Agrasen Institute of Technology, Delhi (2026).
