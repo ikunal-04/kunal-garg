@@ -1,4 +1,4 @@
-# kunal-garg.vercel.app
+# kunalgarg.live
 
 Personal site. Next.js app router, one page, plain CSS, Geist.
 

@@ -2,8 +2,8 @@
 
 > AI and backend engineer in Bengaluru, India. Builds production LLM agents (LangGraph, LangChain, Langfuse, LLM evals) and the Python/FastAPI services they run on, at OnFinance AI. Open to AI and backend engineering roles: Bengaluru, remote, or relocation.
 
-- Site: https://kunal-garg.vercel.app
-- Resume (PDF): https://kunal-garg.vercel.app/resume.pdf
+- Site: https://kunalgarg.live
+- Resume (PDF): https://kunalgarg.live/resume.pdf
 - Email: kunalgarg054@gmail.com
 - GitHub: https://github.com/ikunal-04
 - LinkedIn: https://www.linkedin.com/in/ikunal04/

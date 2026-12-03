@@ -3,7 +3,7 @@
 export const site = {
   name: 'Kunal Garg',
   role: 'AI and backend engineer, Bengaluru',
-  url: 'https://kunal-garg.vercel.app',
+  url: 'https://kunalgarg.live',
   // <title>: name first (people search the name), then the roles recruiters search.
   title: 'Kunal Garg | AI Engineer, LLM Agents and Backend | Bengaluru',
   // ~155 chars, shown as the Google snippet.

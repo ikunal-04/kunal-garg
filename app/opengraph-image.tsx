@@ -71,7 +71,7 @@ export default async function Image() {
             />
             {availability.headline}
           </div>
-          <div style={{ color: '#f2f2f2' }}>kunal-garg.vercel.app</div>
+          <div style={{ color: '#f2f2f2' }}>kunalgarg.live</div>
         </div>
       </div>
     ),
