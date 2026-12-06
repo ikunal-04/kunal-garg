@@ -10,7 +10,7 @@ export const site = {
   description:
     'Kunal Garg is an AI and backend engineer in Bengaluru building production LLM agents with LangGraph, Python and FastAPI at OnFinance AI. Open to new roles.',
   image: '/kunal-garg.jpg',
-  updated: '2026-12-03',
+  updated: '2026-12-06',
 };
 
 // Recruiter call to action, shown under the name and in Contact.
@@ -112,13 +112,69 @@ export const projects: Project[] = [
     name: 'Innpae',
     description:
       'Turns a plain-English product idea into a working backend: API routes, a database schema and a downloadable project.',
-    links: [{ label: 'Code', href: 'https://github.com/ikunal-04/innpae' }],
+    links: [
+      { label: 'Website', href: 'https://innpae-ai.vercel.app/' },
+      { label: 'Code', href: 'https://github.com/ikunal-04/innpae' },
+    ],
   },
   {
     name: 'aoVest',
     description:
       'Token vesting with streamed transfers on AO, Arweave’s compute layer. Won a $3,000 bounty and $5,000 in follow-on funding at Arweave India Hacker House 2024.',
     links: [{ label: 'Code', href: 'https://github.com/ikunal-04/aovest' }],
+  },
+];
+
+// Smaller things built for fun, shown as a compact list.
+export const sideProjects: Project[] = [
+  {
+    name: 'Twin Unwrapped',
+    description:
+      'Finds your Spotify Wrapped 2026 Audio Twin. The card is read on your phone, and handles are revealed only when both twins opt in.',
+    links: [
+      { label: 'Website', href: 'https://twin-unwrapped.live/' },
+      { label: 'Code', href: 'https://github.com/ikunal-04/listening-twin' },
+    ],
+  },
+  {
+    name: 'Meet Keyword Alert',
+    description:
+      'Chrome extension that pings Slack when someone says your name in a Google Meet call.',
+    links: [
+      { label: 'Code', href: 'https://github.com/ikunal-04/meet-keyword-alert' },
+    ],
+  },
+  {
+    name: 'OnchainAura',
+    description: 'Turns a wallet’s onchain history on Base into an Aura score.',
+    links: [
+      { label: 'Website', href: 'https://www.onchainaura.fun/' },
+      { label: 'Code', href: 'https://github.com/ikunal-04/aura' },
+    ],
+  },
+  {
+    name: 'NumPay',
+    description:
+      'Send USDC on Base to a phone number instead of a wallet address. Gasless.',
+    links: [
+      { label: 'Website', href: 'https://app.numpay.app/' },
+      { label: 'Code', href: 'https://github.com/ikunal-04/numpay' },
+    ],
+  },
+  {
+    name: 'EaseMyExpo',
+    description: 'Event website for an expo builder, with 50+ custom stall designs.',
+    links: [{ label: 'Website', href: 'https://easemyexpo.com/' }],
+  },
+  {
+    name: 'CryptoBasket',
+    description: 'Landing page for a crypto portfolio tracker.',
+    links: [
+      {
+        label: 'Website',
+        href: 'https://basket-finance-landing-page.vercel.app/',
+      },
+    ],
   },
 ];
 

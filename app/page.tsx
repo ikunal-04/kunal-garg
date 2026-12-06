@@ -8,6 +8,7 @@ import {
   openSource,
   availability,
   projects,
+  sideProjects,
   site,
   stack,
 } from './data';
@@ -141,6 +142,31 @@ export default function Home() {
             </div>
           ))}
         </div>
+      </Section>
+
+      <Section title='Side projects'>
+        <ul className='rows side'>
+          {sideProjects.map((project) => (
+            <li key={project.name} className='row-body'>
+              <div>
+                <h3 className='medium'>{project.name}</h3>
+                <p className='small dim'>{project.description}</p>
+              </div>
+              <p className='meta small side-links'>
+                {project.links.map((l) => (
+                  <a
+                    key={l.href}
+                    className='underlined'
+                    href={l.href}
+                    {...external}
+                  >
+                    {l.label}
+                  </a>
+                ))}
+              </p>
+            </li>
+          ))}
+        </ul>
       </Section>
 
       <Section title='Open source'>

@@ -18,8 +18,17 @@
 ## Projects
 
 - Euno: voice and text AI companion. Streaming Deepgram STT, Gemini, Deepgram TTS, barge-in, mem0 memory. https://euno-ai.vercel.app/ , https://github.com/ikunal-04/euno
-- Innpae: turns a plain-English product idea into a working backend. https://github.com/ikunal-04/innpae
+- Innpae: turns a plain-English product idea into a working backend. https://innpae-ai.vercel.app/ , https://github.com/ikunal-04/innpae
 - aoVest: token vesting on AO (Arweave). $3,000 bounty and $5,000 funding at Arweave India Hacker House 2024. https://github.com/ikunal-04/aovest
+
+## Side projects
+
+- Twin Unwrapped: finds your Spotify Wrapped 2026 Audio Twin, mutual opt-in reveal. https://twin-unwrapped.live/
+- Meet Keyword Alert: Chrome extension that pings Slack when your name is said in Google Meet. https://github.com/ikunal-04/meet-keyword-alert
+- OnchainAura: Aura score from a wallet's onchain history on Base. https://www.onchainaura.fun/
+- NumPay: gasless USDC payments to phone numbers on Base. https://app.numpay.app/
+- EaseMyExpo: event website with 50+ custom stall designs. https://easemyexpo.com/
+- CryptoBasket: landing page for a crypto portfolio tracker.
 
 ## Open source
 
